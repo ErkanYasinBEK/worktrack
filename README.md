@@ -34,7 +34,7 @@ WorkTrack, staj sürecindeki görevleri eklemek, takip etmek ve düzenlemek içi
 Projeyi bilgisayarınızda çalıştırmak için:
 
 ```bash
-git clone [GITHUB_REPOSITORY_URL](https://github.com/ErkanYasinBEK/worktrack.git)
+git clone (https://github.com/ErkanYasinBEK/worktrack.git)
 cd worktrack
 npm install
 npm run dev
