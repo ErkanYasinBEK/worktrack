@@ -1,0 +1,152 @@
+:root {
+  font-family:
+    Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background-color: #f4f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f4f7fb;
+  color: #172033;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.brand-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  color: #ffffff;
+  background-color: #0d6efd;
+  border-radius: 10px;
+}
+
+.statistics-section {
+  margin-top: 2rem;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  margin-bottom: 0.25rem;
+  color: #172033;
+  font-size: 1.35rem;
+  font-weight: 750;
+}
+
+.section-description {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #e7ecf3;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.stat-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  font-size: 1.35rem;
+  border-radius: 14px;
+}
+
+.stat-icon-primary {
+  color: #0d6efd;
+  background-color: #e8f1ff;
+}
+
+.stat-icon-warning {
+  color: #b77900;
+  background-color: #fff5d6;
+}
+
+.stat-icon-info {
+  color: #087990;
+  background-color: #ddf6fb;
+}
+
+.stat-icon-success {
+  color: #198754;
+  background-color: #e8f7ef;
+}
+
+.stat-value {
+  display: block;
+  color: #172033;
+  font-size: 1.65rem;
+  font-weight: 750;
+  line-height: 1.1;
+}
+
+.stat-title {
+  display: block;
+  margin-top: 0.3rem;
+  color: #64748b;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+
+@media (max-width: 767.98px) {
+  .navbar .badge {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .stat-card {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .stat-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .stat-value {
+    font-size: 1.4rem;
+  }
+}
