@@ -53,7 +53,7 @@ Production dosyaları `dist` klasöründe oluşturulur.
 
 ## Canlı Demo
 
-Netlify bağlantısı yayın işlemi tamamlandıktan sonra eklenecektir.
+Netlify bağlantısı : https://worktrackintern.netlify.app/
 
 ## Geliştirici
 
